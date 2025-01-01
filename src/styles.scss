@@ -1,0 +1,10 @@
+$primary: #333333;
+
+.button {
+  color: $primary;
+  padding: 8px;
+
+  &:hover {
+    color: #000000;
+  }
+}
